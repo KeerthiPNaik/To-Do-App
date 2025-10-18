@@ -21,3 +21,7 @@ It allows users to add, delete, and edit tasks — all in the browser with no ba
 3. Open index.html in your browser.
 
 
+## Live Demo
+
+[View Live App](https://KeerthiPNaik.github.io/To-Do-App/)
+
